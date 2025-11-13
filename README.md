@@ -6,6 +6,15 @@
   <b>Físico · Máster en Ciencia de Datos e Ingeniería de Computadores · Machine Learning & Software Dev</b>
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Juamp667&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juamp667&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    alt="Top Langs"
+  />
+</p>
+
+
 ---
 
 ## 🚀 Sobre mí
@@ -13,8 +22,7 @@
 - 🎓 Graduado en **Física** y estudiante de **Máster en Ciencia de Datos e Ingeniería de Computadores**  
 - 🤖 Muy interesado en **Machine Learning**, **Data Science** y aplicaciones reales (finanzas, negocio, producto)  
 - 💻 Combino **análisis de datos**, **ML** y **desarrollo web** para construir proyectos útiles y bien hechos  
-- 📊 Me gusta convertir datos en decisiones y prototipos en productos  
-- 📈 En paralelo, estoy construyendo proyectos propios (apps, extensiones, herramientas para makers y empresas)
+- 📈 En paralelo, estoy construyendo proyectos propios (apps, extensiones, herramientas)
 
 ---
 
@@ -37,8 +45,8 @@
 **Herramientas**
 
 - Git & GitHub  
-- Linux  
-- VS Code  
+- Arch Linux  
+- VSCodium  
 - (Y muchas ganas de seguir aprendiendo 🙂)
 
 ---
@@ -60,9 +68,6 @@ Extensión de Chrome para simplificar YouTube y hacerlo más “consciente”, r
 🔹 **[my_portfolio](https://github.com/Juamp667/my_portfolio)**  
 Portafolio personal desarrollado con TypeScript, donde reúno proyectos y experiencias.
 
-🔹 **[100DaysOfCodeTheCompletePythonProBootcamp](https://github.com/Juamp667/100DaysOfCodeTheCompletePythonProBootcamp)**  
-Repositorio del bootcamp de Python, con ejercicios y proyectos para reforzar fundamentos y buenas prácticas.
-
 ---
 
 ## 🎯 Ahora mismo estoy…
@@ -79,16 +84,4 @@ Repositorio del bootcamp de Python, con ejercicios y proyectos para reforzar fun
 - 🌐 GitHub: [@Juamp667](https://github.com/Juamp667)
 
 Si te interesan mis proyectos o ves sinergias, estoy abierto a colaborar 😊
-
----
-
-## 📊 Algunos stats de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Juamp667&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juamp667&layout=compact&theme=github_dark&hide_border=true" alt="Top Langs" />
-</p>
 
